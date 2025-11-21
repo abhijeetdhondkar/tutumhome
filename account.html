@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account - Tutum Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" class="logo-link"><span class="logo-text">Tutum Home</span></a>
+                </div>
+                <nav class="nav">
+                    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="smart-home.html">Smart Home</a></li>
+                        <li><a href="help-support.html">Help & Support</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="account.html" class="active">Account</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">My Account</h1>
+            <p class="page-subtitle">Manage your account settings and system</p>
+        </div>
+    </section>
+
+    <!-- Account Section -->
+    <section class="account-section">
+        <div class="container">
+            <div class="account-tabs">
+                <button class="tab-button active" data-tab="overview">Overview</button>
+                <button class="tab-button" data-tab="devices">My Devices</button>
+                <button class="tab-button" data-tab="settings">Settings</button>
+                <button class="tab-button" data-tab="billing">Billing</button>
+            </div>
+
+            <!-- Overview Tab -->
+            <div class="tab-content active" id="overview">
+                <div class="account-overview">
+                    <div class="overview-card">
+                        <h3>System Status</h3>
+                        <div class="status-indicator online">
+                            <span class="status-dot"></span>
+                            <span>All Systems Online</span>
+                        </div>
+                        <p class="status-details">Last checked: Just now</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Active Devices</h3>
+                        <div class="device-count">
+                            <span class="count-number">8</span>
+                            <span class="count-label">Devices Connected</span>
+                        </div>
+                        <a href="#devices" class="btn btn-outline">View All Devices</a>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Subscription</h3>
+                        <div class="subscription-info">
+                            <p class="subscription-plan">Complete Home Package</p>
+                            <p class="subscription-price">£49.99/month</p>
+                            <p class="subscription-status">Active - Pay as you go</p>
+                        </div>
+                        <a href="#billing" class="btn btn-outline">Manage Subscription</a>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">🔒</div>
+                            <div class="activity-content">
+                                <p class="activity-title">Front door locked</p>
+                                <p class="activity-time">2 minutes ago</p>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">💡</div>
+                            <div class="activity-content">
+                                <p class="activity-title">Living room lights turned on</p>
+                                <p class="activity-time">15 minutes ago</p>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">🌡️</div>
+                            <div class="activity-content">
+                                <p class="activity-title">Thermostat adjusted to 21°C</p>
+                                <p class="activity-time">1 hour ago</p>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📹</div>
+                            <div class="activity-content">
+                                <p class="activity-title">Motion detected - Front camera</p>
+                                <p class="activity-time">2 hours ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Devices Tab -->
+            <div class="tab-content" id="devices">
+                <h2 class="section-title">My Devices</h2>
+                <div class="devices-grid">
+                    <div class="device-card">
+                        <div class="device-icon">🏠</div>
+                        <h3 class="device-name">Smart Hub</h3>
+                        <p class="device-status online">Online</p>
+                        <p class="device-location">Living Room</p>
+                    </div>
+                    <div class="device-card">
+                        <div class="device-icon">🔒</div>
+                        <h3 class="device-name">Front Door Sensor</h3>
+                        <p class="device-status online">Online</p>
+                        <p class="device-location">Front Door</p>
+                    </div>
+                    <div class="device-card">
+                        <div class="device-icon">🔒</div>
+                        <h3 class="device-name">Back Door Sensor</h3>
+                        <p class="device-status online">Online</p>
+                        <p class="device-location">Back Door</p>
+                    </div>
+                    <div class="device-card">
+                        <div class="device-icon">📹</div>
+                        <h3 class="device-name">Front Camera</h3>
+                        <p class="device-status online">Online</p>
+                        <p class="device-location">Front Entrance</p>
+                    </div>
+                    <div class="device-card">
+                        <div class="device-icon">🌡️</div>
+                        <h3 class="device-name">Smart Thermostat</h3>
+                        <p class="device-status online">Online</p>
+                        <p class="device-location">Hallway</p>
+                    </div>
+                    <div class="device-card">
+                        <div class="device-icon">💡</div>
+                        <h3 class="device-name">Smart Light Switch</h3>
+                        <p class="device-status online">Online</p>
+                        <p class="device-location">Living Room</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div class="tab-content" id="settings">
+                <h2 class="section-title">Account Settings</h2>
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label for="accountName">Full Name</label>
+                        <input type="text" id="accountName" value="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="accountEmail">Email Address</label>
+                        <input type="email" id="accountEmail" value="john.doe@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="accountPhone">Phone Number</label>
+                        <input type="tel" id="accountPhone" value="+44 123 456 7890">
+                    </div>
+                    <div class="form-group">
+                        <label for="accountAddress">Address</label>
+                        <textarea id="accountAddress" rows="3">123 Main Street, London, UK</textarea>
+                    </div>
+                    <button class="btn btn-primary">Save Changes</button>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Notifications</h3>
+                    <div class="setting-item">
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                        <div>
+                            <p class="setting-label">Email Notifications</p>
+                            <p class="setting-description">Receive email alerts for security events</p>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                        <div>
+                            <p class="setting-label">SMS Notifications</p>
+                            <p class="setting-description">Receive text message alerts</p>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                        <div>
+                            <p class="setting-label">Push Notifications</p>
+                            <p class="setting-description">Receive push notifications on mobile app</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Billing Tab -->
+            <div class="tab-content" id="billing">
+                <h2 class="section-title">Billing & Subscription</h2>
+                <div class="billing-info">
+                    <div class="billing-card">
+                        <h3>Current Plan</h3>
+                        <p class="plan-name">Complete Home Package</p>
+                        <p class="plan-price">£49.99/month</p>
+                        <p class="plan-type">Pay as you go - No contract</p>
+                    </div>
+                </div>
+
+                <div class="billing-history">
+                    <h3>Payment History</h3>
+                    <table class="billing-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>01 Dec 2024</td>
+                                <td>Monthly Subscription</td>
+                                <td>£49.99</td>
+                                <td><span class="status-paid">Paid</span></td>
+                            </tr>
+                            <tr>
+                                <td>01 Nov 2024</td>
+                                <td>Monthly Subscription</td>
+                                <td>£49.99</td>
+                                <td><span class="status-paid">Paid</span></td>
+                            </tr>
+                            <tr>
+                                <td>01 Oct 2024</td>
+                                <td>Monthly Subscription</td>
+                                <td>£49.99</td>
+                                <td><span class="status-paid">Paid</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="billing-actions">
+                    <button class="btn btn-outline">Update Payment Method</button>
+                    <button class="btn btn-outline">Download Invoice</button>
+                    <button class="btn btn-outline">Cancel Subscription</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo-link"><span class="logo-text">Tutum Home</span></a>
+                </div>
+                <div class="footer-links">
+                    <a href="help-support.html#about">About Us</a>
+                    <a href="help-support.html#terms">Terms & Conditions</a>
+                    <a href="help-support.html#privacy">Privacy Policy</a>
+                    <a href="help-support.html#accessibility">Accessibility</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Lucrum Consultancy Limited - Vyman House, 104 College Rd, Harrow HA1 1BQ. © Tutum Home</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Tab Switching
+        document.querySelectorAll('.tab-button').forEach(button => {
+            button.addEventListener('click', () => {
+                const tabName = button.getAttribute('data-tab');
+                
+                // Remove active class from all tabs and buttons
+                document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                button.classList.add('active');
+                document.getElementById(tabName).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
+
